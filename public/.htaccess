@@ -1,0 +1,5 @@
+RewriteEngine On
+
+# Redirige a HTTPS si no está en HTTPS ya
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
